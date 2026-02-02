@@ -27,7 +27,6 @@ Linux/OS --> /mvnw spring-boot:run
  ## Usuario y password de la BBDD
 
  user - sa
- pass - 
 
  Para ver la documentacion interactiva para probar todas las API's
 
