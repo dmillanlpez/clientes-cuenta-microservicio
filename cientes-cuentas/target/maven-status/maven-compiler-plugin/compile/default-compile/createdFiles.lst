@@ -1,0 +1,16 @@
+com\diegomillan\clientescuentas\domain\port\CuentaRepositoryPort.class
+com\diegomillan\clientescuentas\CientesCuentasApplication.class
+com\diegomillan\clientescuentas\infrastructure\web\dto\ClienteRequestDTO.class
+com\diegomillan\clientescuentas\domain\model\Cliente.class
+com\diegomillan\clientescuentas\infrastructure\persistence\adapter\CuentaRepositoryAdapter.class
+com\diegomillan\clientescuentas\infrastructure\web\dto\ClienteResponseDTO.class
+com\diegomillan\clientescuentas\infrastructure\persistence\repository\CuentaJPARepository.class
+com\diegomillan\clientescuentas\infrastructure\persistence\entity\ClienteEntity.class
+com\diegomillan\clientescuentas\domain\model\CuentaBancaria.class
+com\diegomillan\clientescuentas\infrastructure\web\controller\CuentaController.class
+com\diegomillan\clientescuentas\domain\port\ClienteRepositoryPort.class
+com\diegomillan\clientescuentas\application\service\ClienteService.class
+com\diegomillan\clientescuentas\infrastructure\web\controller\ClienteController.class
+com\diegomillan\clientescuentas\infrastructure\persistence\entity\CuentaBancariaEntity.class
+com\diegomillan\clientescuentas\application\service\CuentaService.class
+com\diegomillan\clientescuentas\infrastructure\persistence\repository\ClienteJPARepository.class
