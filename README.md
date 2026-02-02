@@ -24,6 +24,11 @@ Linux/OS --> /mvnw spring-boot:run
 
  http://localhost:8080/swagger-ui.html
 
+ ## Usuario y password de la BBDD
+
+ user - sa
+ pass - 
+
  Para ver la documentacion interactiva para probar todas las API's
 
 ## Como ejecutar los test 
